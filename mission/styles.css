@@ -66,3 +66,16 @@ body {
     max-width: 200px;
     height: auto;
   }
+
+  /* Dark mode styles */
+  body.dark {
+    background-color: #333;
+    color: white;
+  }
+  body.dark h2{
+    color: #A0D4ED;
+  }
+  body.dark .page {
+    background-color: #333;
+    border-color: white;
+  }
